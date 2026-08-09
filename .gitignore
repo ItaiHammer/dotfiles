@@ -1,0 +1,17 @@
+.DS_Store
+*.local
+*.secret
+.env
+.env.*
+
+# Shell state and generated caches
+.zsh_history
+.zcompdump*
+*.zwc
+
+# Local backups created by scripts/apply.sh
+.dotfiles-backups/
+
+# Editor noise
+*.swp
+*.swo
