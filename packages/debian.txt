@@ -1,0 +1,11 @@
+# Optional Debian/Ubuntu package names for the terminal setup when available.
+# install.sh installs required basics (zsh, git, curl, and CA certificates) first.
+# Availability varies by distro release; unavailable optional packages are skipped.
+bat
+chafa
+eza
+fastfetch
+fzf
+git
+glow
+zoxide
