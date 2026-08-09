@@ -1,0 +1,47 @@
+{
+  "$schema": "https://github.com/fastfetch-cli/fastfetch/raw/master/doc/json_schema.json",
+  "display": {
+    "color": {
+      "separator": "90"
+    }
+  },
+  "modules": [
+    "title",
+    "separator",
+    "os",
+    "host",
+    "kernel",
+    "uptime",
+    "packages",
+    "shell",
+    "display",
+    "de",
+    "wm",
+    "wmtheme",
+    "theme",
+    "icons",
+    "font",
+    "cursor",
+    "terminal",
+    "terminalfont",
+    "cpu",
+    "gpu",
+    "memory",
+    "swap",
+    "disk",
+    "localip",
+    "battery",
+    "poweradapter",
+    "locale",
+    {
+      "type": "command",
+      "key": "Last Login",
+      "keyColor": "90",
+      "outputColor": "90",
+      "separator": ": ",
+      "text": "last -2 \"$USER\" | awk 'NF >= 6 {saved[++n] = $3 \" \" $4 \" \" $5 \" \" $6 \" on \" $2} END {if (n >= 2) print saved[2]; else if (n == 1) print saved[1]}'"
+    },
+    "break",
+    "colors"
+  ]
+}

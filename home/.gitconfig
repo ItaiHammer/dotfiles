@@ -1,0 +1,6 @@
+[user]
+	email = itaihammer1@gmail.com
+	name = Itai Hammmer
+
+[include]
+	path = ~/.gitconfig.local
