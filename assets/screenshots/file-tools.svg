@@ -1,0 +1,28 @@
+<svg width="1100" height="620" viewBox="0 0 1100 620" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Eza Bat and fzf-tab preview</title>
+  <desc id="desc">Terminal preview of file tooling colors and previews.</desc>
+  <rect width="1100" height="620" rx="24" fill="#11111B"/>
+  <rect x="28" y="28" width="1044" height="564" rx="18" fill="#1E1E2E" stroke="#45475A" stroke-width="2"/>
+  <circle cx="64" cy="62" r="8" fill="#F38BA8"/>
+  <circle cx="92" cy="62" r="8" fill="#F9E2AF"/>
+  <circle cx="120" cy="62" r="8" fill="#A6E3A1"/>
+  <text x="550" y="68" fill="#A6ADC8" font-family="JetBrains Mono, Menlo, Consolas, monospace" font-size="17" text-anchor="middle">eza + bat + fzf-tab</text>
+
+  <g font-family="JetBrains Mono, Menlo, Consolas, monospace" font-size="22">
+    <text x="76" y="128" fill="#89B4FA">$ eza -la --icons --git</text>
+    <text x="76" y="176" fill="#6C7086">drwxr-xr-x</text><text x="230" y="176" fill="#89B4FA"> config</text><text x="420" y="176" fill="#A6E3A1"> +</text>
+    <text x="76" y="212" fill="#6C7086">drwxr-xr-x</text><text x="230" y="212" fill="#89B4FA"> shell</text><text x="420" y="212" fill="#A6E3A1"> +</text>
+    <text x="76" y="248" fill="#6C7086">drwxr-xr-x</text><text x="230" y="248" fill="#89B4FA"> scripts</text><text x="420" y="248" fill="#A6E3A1"> +</text>
+    <text x="76" y="284" fill="#6C7086">.rw-r--r--</text><text x="230" y="284" fill="#CDD6F4"> README.md</text><text x="420" y="284" fill="#F9E2AF"> ?</text>
+
+    <rect x="520" y="116" width="492" height="270" rx="10" fill="#181825" stroke="#45475A"/>
+    <text x="548" y="158" fill="#CBA6F7">fzf-tab preview</text>
+    <text x="548" y="204" fill="#A6ADC8">config/ghostty/config.ghostty</text>
+    <text x="548" y="246" fill="#89B4FA">theme</text><text x="646" y="246" fill="#CDD6F4"> = Catppuccin Mocha</text>
+    <text x="548" y="282" fill="#89B4FA">background-opacity</text><text x="814" y="282" fill="#CDD6F4"> = 0.85</text>
+    <text x="548" y="318" fill="#89B4FA">background-blur</text><text x="772" y="318" fill="#CDD6F4"> = 25</text>
+  </g>
+
+  <text x="76" y="486" fill="#CDD6F4" font-family="JetBrains Mono, Menlo, Consolas, monospace" font-size="20">Eza gets muted blue directories and git status. fzf-tab previews folders with eza and files with bat.</text>
+  <text x="76" y="530" fill="#A6E3A1" font-family="JetBrains Mono, Menlo, Consolas, monospace" font-size="20">Pick this feature: shell/plugins.zsh + shell/colors.zsh</text>
+</svg>

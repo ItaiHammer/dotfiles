@@ -1,0 +1,26 @@
+<svg width="1100" height="500" viewBox="0 0 1100 500" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Compact prompt</title>
+  <desc id="desc">Terminal preview of the custom itis-compact prompt.</desc>
+  <rect width="1100" height="500" rx="24" fill="#11111B"/>
+  <rect x="28" y="28" width="1044" height="444" rx="18" fill="#1E1E2E" stroke="#45475A" stroke-width="2"/>
+  <circle cx="64" cy="62" r="8" fill="#F38BA8"/>
+  <circle cx="92" cy="62" r="8" fill="#F9E2AF"/>
+  <circle cx="120" cy="62" r="8" fill="#A6E3A1"/>
+  <text x="550" y="68" fill="#A6ADC8" font-family="JetBrains Mono, Menlo, Consolas, monospace" font-size="17" text-anchor="middle">itis-compact.zsh-theme</text>
+
+  <g font-family="JetBrains Mono, Menlo, Consolas, monospace" font-size="28">
+    <text x="88" y="142" fill="#FAB387">~</text>
+    <text x="116" y="142" fill="#CBA6F7">/.../Dev/GitHub/dotfiles</text>
+    <text x="548" y="142" fill="#A6ADC8"> main</text>
+    <text x="632" y="142" fill="#A6E3A1">•</text>
+    <text x="88" y="198" fill="#89B4FA">$ ./scripts/check.sh</text>
+    <text x="88" y="246" fill="#A6E3A1">Checks passed</text>
+
+    <text x="88" y="318" fill="#FAB387">~</text>
+    <text x="116" y="318" fill="#CBA6F7">/.../Dev/GitHub/dotfiles</text>
+    <text x="548" y="318" fill="#A6ADC8"> main*</text>
+    <text x="656" y="318" fill="#F38BA8">•</text>
+  </g>
+
+  <text x="88" y="408" fill="#CDD6F4" font-family="JetBrains Mono, Menlo, Consolas, monospace" font-size="20">Long paths collapse to the last three folders. The status dot flips green/red after each command.</text>
+</svg>

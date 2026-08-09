@@ -1,0 +1,63 @@
+<svg width="1400" height="760" viewBox="0 0 1400 760" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">fzf-tab preview</title>
+  <desc id="desc">Terminal preview showing fzf-tab completions with a bat file preview pane.</desc>
+  <defs>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="20" stdDeviation="24" flood-color="#000000" flood-opacity="0.35"/>
+    </filter>
+  </defs>
+
+  <rect x="34" y="32" width="1332" height="696" rx="28" fill="#111827" stroke="#45475A" stroke-width="2" filter="url(#shadow)"/>
+  <rect x="34" y="32" width="1332" height="86" rx="28" fill="#151926"/>
+  <circle cx="78" cy="75" r="13" fill="#FF5F57"/>
+  <circle cx="118" cy="75" r="13" fill="#FFBD2E"/>
+  <circle cx="158" cy="75" r="13" fill="#28C840"/>
+
+  <g font-family="JetBrains Mono, Menlo, Consolas, monospace">
+    <text x="76" y="158" font-size="28" fill="#FAB387">~</text>
+    <text x="124" y="158" font-size="28" fill="#CBA6F7">/.../Dev/GitHub/dotfiles</text>
+    <text x="610" y="158" font-size="28" fill="#A6ADC8">main</text>
+    <circle cx="688" cy="148" r="6" fill="#A6E3A1"/>
+
+    <text x="76" y="224" font-size="26" fill="#89B4FA">$ vim config/</text>
+    <rect x="310" y="194" width="98" height="42" rx="10" fill="#313244" stroke="#585B70"/>
+    <text x="336" y="224" font-size="22" fill="#CDD6F4">TAB</text>
+
+    <rect x="76" y="272" width="1248" height="354" rx="16" fill="#181825" stroke="#45475A"/>
+    <line x1="610" y1="272" x2="610" y2="626" stroke="#313244" stroke-width="2"/>
+    <rect x="96" y="396" width="486" height="48" rx="8" fill="#313244"/>
+
+    <text x="104" y="322" font-size="21" fill="#CBA6F7">fzf-tab completions</text>
+    <text x="650" y="322" font-size="21" fill="#CBA6F7">bat preview</text>
+
+    <g font-size="22">
+      <text x="104" y="370" fill="#89B4FA">config/fastfetch/config.jsonc</text>
+      <text x="104" y="428" fill="#CDD6F4">config/ghostty/config.ghostty</text>
+      <text x="104" y="486" fill="#89B4FA">config/glow/glow.yml.tmpl</text>
+      <text x="104" y="544" fill="#89B4FA">config/bat/config</text>
+      <text x="104" y="592" fill="#A6ADC8">shell/plugins.zsh</text>
+    </g>
+
+    <g font-size="22">
+      <text x="650" y="374" fill="#6C7086">1</text>
+      <text x="706" y="374" fill="#89B4FA">theme</text>
+      <text x="856" y="374" fill="#CDD6F4">= Catppuccin Mocha</text>
+
+      <text x="650" y="426" fill="#6C7086">2</text>
+      <text x="706" y="426" fill="#89B4FA">font-size</text>
+      <text x="856" y="426" fill="#CDD6F4">= 12</text>
+
+      <text x="650" y="478" fill="#6C7086">3</text>
+      <text x="706" y="478" fill="#89B4FA">background-opacity</text>
+      <text x="996" y="478" fill="#CDD6F4">= 0.85</text>
+
+      <text x="650" y="530" fill="#6C7086">4</text>
+      <text x="706" y="530" fill="#89B4FA">background-blur</text>
+      <text x="946" y="530" fill="#CDD6F4">= 25</text>
+    </g>
+
+    <rect x="96" y="650" width="296" height="44" rx="8" fill="#11111B" stroke="#313244"/>
+    <text x="116" y="680" font-size="20" fill="#A6E3A1">&gt; config/ghostty</text>
+    <text x="430" y="680" font-size="20" fill="#A6ADC8">Tab completion becomes a fuzzy picker with live previews.</text>
+  </g>
+</svg>
